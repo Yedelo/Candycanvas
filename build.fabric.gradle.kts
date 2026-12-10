@@ -120,6 +120,11 @@ publishMods {
 		requires("fabric-api")
 		requires("supermartijn642s-config-lib")
 	}
+
+	github {
+		accessToken.set(providers.environmentVariable("GITHUB_TOKEN"))
+		parent(project(":").tasks.named("publishGithub"))
+	}
 }
 
 java {
