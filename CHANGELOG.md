@@ -1,3 +1,3 @@
-## **2.1.0**
+## **2.1.1**
 
-- Add 26.3 support
+- Added 26.4 compatibility
